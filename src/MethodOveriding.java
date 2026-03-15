@@ -1,6 +1,4 @@
-import javax.swing.text.AsyncBoxView.ChildLocator;
-
-// A Simple Java program to demonstrate  
+// A Simple Java program to demonstrate
 // method overriding in java 
   
 // Base Class 

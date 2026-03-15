@@ -19,5 +19,6 @@ public class DateTimeTest {
         LocalTime asiaKuwaitZone=LocalTime.now(ZoneId.of("Asia/Kuwait"));
         System.out.println(asiaKuwaitZone);
 	}
+	
 
 }

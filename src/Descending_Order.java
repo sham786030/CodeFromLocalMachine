@@ -1,4 +1,3 @@
-import java.util.Scanner;
 public class Descending_Order
 {
     public static void main(String[] args) 
@@ -19,6 +18,7 @@ public class Descending_Order
                     a[i] = a[j];
                     a[j] = temp;
                 }
+                
             }
         }
         System.out.print("Descending Order:");

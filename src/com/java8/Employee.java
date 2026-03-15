@@ -1,17 +1,14 @@
 package com.java8;
 
-import java.util.*;
-import java.util.stream.Collectors;
-
 class Employee {
     private String name;
-    private int age;
+    private Integer age;
     private double salary;
 
     // Constructor
-    public Employee(String name, int age, double salary) {
+    public Employee(String name, int i, double salary) {
         this.name = name;
-        this.age = age;
+        this.age = i;
         this.salary = salary;
     }
 
@@ -20,7 +17,7 @@ class Employee {
         return name;
     }
 
-    public int getAge() {
+    public Integer getAge() {
         return age;
     }
 

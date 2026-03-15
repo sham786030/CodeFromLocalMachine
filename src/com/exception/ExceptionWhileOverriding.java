@@ -1,7 +1,5 @@
 package com.exception;
 
-import java.io.IOException;
-
 public class ExceptionWhileOverriding {
 
 	public static void main(String[] args) {

@@ -3,8 +3,6 @@ package com.programPractice;
 import java.util.ArrayList;
 import java.util.LinkedList;
 
-import javax.sound.sampled.Line;
-
 public class ArrayListNLinkedList {
 
 	public static void main(String[] args) {

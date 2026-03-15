@@ -4,6 +4,11 @@ public class Employee {
 	private int empid;
 	private String empname;
 	private float salary;
+	public Employee(String empname, float salary) {
+		// TODO Auto-generated constructor stub
+		this.empname = empname;
+		this.salary = salary;
+	}
 	public int getEmpid() {
 		return empid;
 	}

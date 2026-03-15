@@ -19,6 +19,7 @@ public class DefaulltMethodInInterf implements Interf1,Interf2 {
 	}
 
 }
+
 interface Interf1{
   
     default  void m1() {

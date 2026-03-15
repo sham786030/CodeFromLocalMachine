@@ -11,9 +11,11 @@ public class FunctionalInterfaceEx{
 	
 
 	}
+@FunctionalInterface
 interface Interf{
 	public int sqrt(int n);
 }
+@FunctionalInterface
 interface Sum
 {
  public int sum(int s,int t) ;

@@ -18,7 +18,7 @@ public class FindMissingNumberMethod2 {
 	        }
 
 	        System.out.print("Missing numbers: ");
-	        for (int i = 1; i <= 10; i++) {
+	        for (int i = 1; i <= 12; i++) {
 	            if (!set.contains(i)) {
 	                System.out.print(i + " ");
 	            }

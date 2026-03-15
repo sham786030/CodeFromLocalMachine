@@ -1,6 +1,4 @@
 package com.overriding;
-import com.overriding.AClass;
-import com.overriding.BClass;
 
 public class CClass extends BClass{
 

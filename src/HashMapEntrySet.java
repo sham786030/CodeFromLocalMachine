@@ -1,12 +1,5 @@
-import java.util.ArrayList;
-import java.util.Collections;
-import java.util.Comparator;
-import java.util.HashMap;
-import java.util.Iterator;
-import java.util.List;
-import java.util.Map;
+import java.util.*;
 import java.util.Map.Entry;
-import java.util.Set;
 import java.util.concurrent.ConcurrentHashMap;
 
 public class HashMapEntrySet {
@@ -59,6 +52,21 @@ public class HashMapEntrySet {
 			
 		}
 		System.out.println(cs);
+		
+		//Java code sort hashMap by key
+		Map<String, String> sortedMap = new HashMap<>();
+		hashMap.entrySet()
+			.stream()
+			.sorted(Map.Entry.comparingByKey())
+			.forEachOrdered(x -> sortedMap.put(x.getKey(), x.getValue()));
+		System.out.println("Sorted Map by key: " + sortedMap);
+		//Java code sort hashMap by value
+		Map<String, String> sortedMapByValue = new HashMap<>();
+		hashMap.entrySet()
+			.stream()
+			.sorted(Map.Entry.comparingByValue())
+			.forEachOrdered(x -> sortedMapByValue.put(x.getKey(), x.getValue()));
+		System.out.println("Sorted Map by value: " + sortedMapByValue);
 	
 
 	}

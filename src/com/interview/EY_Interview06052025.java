@@ -10,6 +10,7 @@ public class EY_Interview06052025 {
 	public static void main(String[] args) {
 		// TODO Auto-generated method stub
 		
+		
 	//Input provided by Interviewer
 		
 		List<String> input = Arrays.asList("one", "two", "three", "four", "five");
@@ -23,6 +24,7 @@ public class EY_Interview06052025 {
 	*/
 		
 		// Grouping by string length
+		
         Map<Integer, List<String>> grouped = input.stream()
                 .collect(Collectors.groupingBy(String::length));
         System.out.println("grouped   :  "+grouped);

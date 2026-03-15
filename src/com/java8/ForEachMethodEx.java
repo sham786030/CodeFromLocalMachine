@@ -1,13 +1,9 @@
 package com.java8;
 
-import static org.hamcrest.CoreMatchers.startsWith;
 
 import java.util.ArrayList;
-import java.util.Collections;
 import java.util.List;
 import java.util.ListIterator;
-import java.util.function.Consumer;
-import java.util.stream.Collector;
 import java.util.stream.Collectors;
 
 public class ForEachMethodEx {

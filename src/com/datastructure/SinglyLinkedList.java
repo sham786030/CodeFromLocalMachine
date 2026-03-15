@@ -1,7 +1,5 @@
 package com.datastructure;
 
-import java.awt.HeadlessException;
-
 public class SinglyLinkedList {
 
 	private ListNode head;

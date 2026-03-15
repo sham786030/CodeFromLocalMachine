@@ -9,6 +9,7 @@ public class ArraysAsList {
 
 	public static void main(String[] args) {
 		// TODO Auto-generated method stub
+		
 		List<Integer> lists=Arrays.asList(1,23,3,4,5);
 		System.out.println(lists);
 		List<Integer> square=lists.stream().map(x->x*x).collect(Collectors.toList());

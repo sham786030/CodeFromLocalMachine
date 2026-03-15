@@ -1,11 +1,6 @@
 package com.serializat;
 
-import java.io.FileInputStream;
-import java.io.FileNotFoundException;
-import java.io.FileOutputStream;
-import java.io.IOException;
-import java.io.ObjectInputStream;
-import java.io.ObjectOutputStream;
+import java.io.*;
 
 public class SerializeEmpObject {
 
@@ -21,6 +16,7 @@ public class SerializeEmpObject {
 			emp.setUid("Uid1");
 			emp.setPassword("password@1");
 			oos.writeObject(emp);
+			
 			
 			System.out.println("Object Serialized succesfully");
 			//Object serialization ended

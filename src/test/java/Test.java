@@ -12,6 +12,7 @@ public class Test {
 		catch(Error e) {
 			
 			
+			
 		}
 		System.out.println("End");
 	}

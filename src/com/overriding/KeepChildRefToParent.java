@@ -4,10 +4,10 @@ public class KeepChildRefToParent {
 
 	public static void main(String[] args) {
 		// TODO Auto-generated method stub
-		//Parent parent=new Child();
-		//parent.m1();
-		Parent parent=new Parent();
+		Parent parent=new Child();
 		parent.m1();
+		//Parent parent=new Parent();
+		//parent.m1();
 
 	}
 

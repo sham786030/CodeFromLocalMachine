@@ -1,5 +1,3 @@
-import java.util.Scanner;
-
 public class FrequecyOfInterger {
 
 	public static void main(String[] args) {

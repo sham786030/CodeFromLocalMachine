@@ -16,6 +16,8 @@ public class OptionalClassUseCase {
 		
         Optional<String> checkNull
             = Optional.ofNullable(words[5]);
+             
+        //Optional<String> checkNull= Optional.
     
         if (checkNull.isPresent()) {
             String word = words[5].toLowerCase();

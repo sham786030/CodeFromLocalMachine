@@ -10,7 +10,7 @@ public class ExceptionTest {
 		try {
 			
 			int c=a/b;
-		
+		 
 			String s=null;
 			s.length();
 

@@ -15,9 +15,11 @@ public class IntersectionOfTwoArray {
 				if (a[i] == b[j]) {
 					// System.out.println(b[j]);
 					hashSet.add(b[j]);
+					System.out.println("Intersection: " + b[j]);
 				}
 		}
 		System.out.println(hashSet);
+		
 	}
 
 }

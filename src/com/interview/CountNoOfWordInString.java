@@ -7,10 +7,14 @@ public class CountNoOfWordInString {
 		String sentence="Ham aapke hai kaun";
 		int count=0;
 		String[] convToStrArray=sentence.split(" ");
-		
-		for(int i=0;i<convToStrArray.length;i++){
+		for(String str:convToStrArray){
+			System.out.println(str);
 			count++;
 		}
+		
+		/*
+		 * for(int i=0;i<convToStrArray.length;i++){ count++; }
+		 */
 		System.out.println("No of words in a Sentence: "+count);
 
 	}
